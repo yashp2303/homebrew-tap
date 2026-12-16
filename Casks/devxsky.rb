@@ -4,23 +4,26 @@ cask "devxsky" do
 
   url "https://github.com/yashp2303/devxsky/releases/download/v#{version}/DevXSky-#{version}-arm64.dmg"
   name "DevXSky"
-  desc "Voice and text AI agent that controls your Mac through Claude Code"
+  desc "Voice and text AI agent that controls the computer through Claude Code"
   homepage "https://github.com/yashp2303/devxsky"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "DevXSky.app"
 
   # The app is signed locally, not notarized by Apple: clear the download flag so it opens
   # without the "unidentified developer" / "damaged" prompt.
-  postflight do
-    system_command "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "#{appdir}/DevXSky.app"]
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args:           ["-dr", "com.apple.quarantine", "{{appdir}}/DevXSky.app"],
+        must_succeed:   false,
+        writable_paths: ["{{appdir}}/DevXSky.app"]
   end
 
   zap trash: [
-    "~/Library/Application Support/@devxsky",
     "~/.devxsky",
+    "~/Library/Application Support/@devxsky",
   ]
 
   caveats <<~EOS
