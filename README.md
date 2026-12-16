@@ -59,3 +59,11 @@ chmod +x /usr/local/bin/meeting-prd
 ```
 
 Neither formula ships credentials. Both prompt for them on first run.
+
+## DevXSky (cask)
+
+Voice and text AI agent that controls your Mac through Claude Code — https://github.com/yashp2303/devxsky
+
+```bash
+brew install --cask yashp2303/tap/devxsky
+```
