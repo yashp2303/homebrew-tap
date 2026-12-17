@@ -1,6 +1,6 @@
 cask "visionsky" do
-  version "1.1.0"
-  sha256 "0a44ebe5a2241269f58f1609966e080a32b3075d27c60a95407435fbfcd0c778"
+  version "1.1.1"
+  sha256 "9cc86548bbfb459bb47f3bf4157420c177b20f4e51c6830d372a42092e5ddd2b"
 
   url "https://github.com/yashp2303/visionsky/releases/download/v#{version}/VisionSky-#{version}-arm64.dmg"
   name "VisionSky"
