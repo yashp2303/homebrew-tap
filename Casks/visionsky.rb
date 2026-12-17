@@ -2,7 +2,7 @@ cask "visionsky" do
   version "1.1.2"
   sha256 "9dc8ef08df108568894b6b2f305647f46cdd654e5b9f6638daf438b31d652fce"
 
-  url "https://github.com/yashp2303/visionsky/releases/download/v#{version}/VisionSky-#{version}-arm64.dmg"
+  url "https://github.com/yashp2303/homebrew-tap/releases/download/visionsky-v#{version}/VisionSky-#{version}-arm64.dmg"
   name "VisionSky"
   desc "Voice and text AI agent that controls the computer through Claude Code"
   homepage "https://github.com/yashp2303/visionsky"
